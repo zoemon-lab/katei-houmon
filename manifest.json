@@ -1,0 +1,27 @@
+{
+  "name": "カテイホウモン｜家庭訪問の順番・道順・時間割",
+  "short_name": "カテイホウモン",
+  "description": "日：訪問する日と開始・終了の時刻（例：13:30〜16:30）。地区：回る順番（学校から近い順や道なり）、となりの地区への移動の分、同じ地区の中の移動の分。家庭：番号・名前・地区・目印（住所は書かなくてよい）・都合（日ごとに ○／×／○時以",
+  "id": "/katei-houmon/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
